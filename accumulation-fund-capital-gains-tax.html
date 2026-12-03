@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accumulation funds and capital gains tax (UK): add the reinvested income | Gainsheet</title>
+<meta name="description" content="Selling accumulation units or an accumulating ETF outside an ISA? The income reinvested each year is added to your CGT cost. A worked example in pounds, plus excess reportable income and equalisation.">
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://gainsheet.co.uk/accumulation-fund-capital-gains-tax.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is reinvested income in an accumulation fund added to the CGT cost?","acceptedAnswer":{"@type":"Answer","text":"Yes. The income accumulated in the fund each year is treated as if it were paid to you and reinvested, so it is added to the allowable cost of your units when you work out the gain. If you leave it out, you overstate the gain."}},
+{"@type":"Question","name":"Where do I find the accumulation amount?","acceptedAnswer":{"@type":"Answer","text":"On the annual tax voucher or consolidated tax certificate from your platform or fund manager, usually shown as accumulation or notional distribution per unit. Multiply by the units you held on the distribution date."}},
+{"@type":"Question","name":"What is excess reportable income on an ETF?","acceptedAnswer":{"@type":"Answer","text":"For offshore reporting funds, such as most Irish-domiciled ETFs, income the fund does not pay out is reported to investors each year as excess reportable income. It is taxable as income and, like accumulation income, increases the cost of your holding for capital gains."}}
+]}
+</script>
+</head>
+<body>
+<header><a href="index.html">Gainsheet</a> · UK capital gains, worked out</header>
+<main>
+<h1>Accumulation funds and capital gains tax</h1>
+<p class="lede">If you hold accumulation units, or an accumulating ETF, outside an ISA or pension, the income the fund reinvests each year <strong>adds to your cost</strong> for capital gains tax. Most DIY spreadsheets miss it, and the result is a gain that's too high.</p>
+
+<h2>Why the reinvested income counts</h2>
+<p>An accumulation fund doesn't pay its income out; it rolls it back into the price of each unit. For tax, you're treated as if the income had been paid to you and you'd bought more of the fund with it. You may already have been taxed on that income as it arose. So when you sell, the reinvested amounts are added to what the units cost you. Otherwise the same money would be taxed twice: once as income, then again as part of the gain.</p>
+
+<h2>Worked example</h2>
+<p>You bought 1,000 accumulation units for £10,000 in 2022, in a general investment account. Your annual tax vouchers show:</p>
+<table>
+<tr><th>Distribution date</th><th>Accumulation per unit</th><th class="n">On 1,000 units, £</th></tr>
+<tr><td>30 Jun 2023</td><td>25.0p</td><td class="n">250</td></tr>
+<tr><td>30 Jun 2024</td><td>28.0p</td><td class="n">280</td></tr>
+</table>
+<p>In August 2025 you sell all 1,000 units for £14,000.</p>
+<table>
+<tr><th>Step</th><th class="n">Ignoring the income, £</th><th class="n">Correct, £</th></tr>
+<tr><td>Proceeds</td><td class="n">14,000</td><td class="n">14,000</td></tr>
+<tr><td>Original cost</td><td class="n">(10,000)</td><td class="n">(10,000)</td></tr>
+<tr><td>Accumulated income added to cost</td><td class="n">–</td><td class="n">(530)</td></tr>
+<tr><td><strong>Gain</strong></td><td class="n"><strong>4,000</strong></td><td class="n"><strong>3,470</strong></td></tr>
+</table>
+<p>The gain is £530 lower. At 24%, that's about £127 of tax on a small holding. On a six-figure portfolio held for ten years, the reinvested income can run to thousands of pounds of extra cost.</p>
+
+<div class="box"><strong>Partial sales:</strong> the accumulated income goes into your Section 104 pool for that fund, along with your purchases. A partial sale takes a proportional slice of the whole pool cost, including the income. See <a href="section-104-pool-calculator-excel.html">how the Section 104 pool works</a>.</div>
+
+<h2>Where to find the numbers</h2>
+<ul>
+<li><strong>Platform tax certificate:</strong> Hargreaves Lansdown, AJ Bell, Interactive Investor and others send an annual consolidated tax certificate. Look for "accumulation" or "notional distribution".</li>
+<li><strong>Fund manager's distribution history:</strong> the pence-per-unit figure for each distribution date. Multiply by the units you held on that date.</li>
+<li><strong>Offshore ETFs:</strong> the fund's annual reportable income report (see below).</li>
+</ul>
+
+<h2>Accumulating ETFs: excess reportable income</h2>
+<p>Most ETFs bought by UK investors are domiciled in Ireland or Luxembourg and have UK "reporting fund" status. Each year the fund publishes its <strong>excess reportable income</strong> per share: income it kept rather than paid out. That amount is taxable as income for the year, and it <strong>adds to your cost</strong> for capital gains, just like accumulation income. It applies to distributing ETFs as well, if they report more income than they paid.</p>
+<p>The figure is in the fund's annual report to investors, usually published within six months of the fund's year end. It's deemed to arise on the fund's distribution date.</p>
+
+<h2>Equalisation: the one that goes the other way</h2>
+<p>The first distribution after you buy into a fund may include an <strong>equalisation</strong> payment. It's a refund of part of what you paid, not income. So it is <strong>deducted</strong> from your cost, and it isn't taxed as income.</p>
+
+<h2>Doing it in a spreadsheet</h2>
+<p>For one fund held for a few years, a calculator and the vouchers are enough. For several funds, partial sales, and buys and sells within 30 days of each other, it gets fiddly fast. <a href="https://gainsheet.gumroad.com/l/uk-shares-cgt">Gainsheet for shares and funds</a> is an Excel workbook with an <em>Adjust</em> row for exactly this. Enter the accumulation, excess reportable income or equalisation as a plus or minus pound amount on its date, and it goes into the right pool. Every match is a visible formula.</p>
+
+<div class="cta">
+<strong>Try it free on your first 20 transactions.</strong><br>
+<a class="btn" href="https://gainsheet.gumroad.com/l/uk-shares-cgt-free">Free Lite workbook</a>
+<a class="btn" href="https://gainsheet.gumroad.com/l/uk-shares-cgt">Full version, £39</a>
+</div>
+
+<h2>FAQ</h2>
+<h3>Does this apply inside an ISA or SIPP?</h3>
+<p>No. There's no capital gains tax inside an ISA or pension, so none of this matters there.</p>
+<h3>I switched from income units to accumulation units of the same fund. Is that a disposal?</h3>
+<p>Often it isn't, if it's a conversion within the same fund, but check the fund manager's notice and HMRC's guidance for your case. Income and accumulation units should be tracked as separate holdings.</p>
+<h3>Is this tax advice?</h3>
+<p>No. It's general information about HMRC's published rules. For your own position, see HMRC's helpsheet HS284 (Shares and Capital Gains Tax) or ask an accountant.</p>
+</main>
+<footer>General information about HMRC's published rules, not tax advice. Rates and thresholds are for 2025/26. © 2026 Gainsheet.</footer>
+</body>
+</html>
