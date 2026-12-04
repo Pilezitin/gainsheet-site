@@ -6,38 +6,145 @@
 <title>Gainsheet: UK capital gains tax on shares, funds and crypto, worked out in Excel</title>
 <meta name="description" content="Excel workbooks that apply HMRC's same-day, 30-day and Section 104 rules to your share, fund or crypto trades and give you the SA108 figures, with every step visible.">
 <link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon_32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon_16.png">
 <link rel="canonical" href="https://gainsheet.co.uk/">
+<meta property="og:title" content="Gainsheet: UK capital gains tax, worked out in Excel">
+<meta property="og:description" content="Applies HMRC's matching rules to your trades and gives you the figures for your return. Every step is a formula you can check.">
+<meta property="og:image" content="https://gainsheet.co.uk/img/summary.webp">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Do I need to report capital gains for 2025/26?","acceptedAnswer":{"@type":"Answer","text":"Generally yes if your gains after losses are over the £3,000 annual exempt amount, if your total sale proceeds are over £50,000 even with no gain, or if you want to claim a loss. ISAs and pensions are exempt."}},
+{"@type":"Question","name":"Why doesn't my broker's profit figure match HMRC's?","acceptedAnswer":{"@type":"Answer","text":"HMRC matches each sale with shares bought the same day, then shares bought in the next 30 days, then the Section 104 pool at average cost. Brokers usually show profit against the specific lots or average they track, so the figures differ when you've bought at several prices or bought back within 30 days."}},
+{"@type":"Question","name":"Does Gainsheet work in Google Sheets or Numbers?","acceptedAnswer":{"@type":"Answer","text":"No. It needs Microsoft Excel 2010 or later on Windows or Mac, or Excel on the web."}}
+]}
+</script>
 </head>
 <body>
-<header><a href="index.html">Gainsheet</a> · UK capital gains, worked out</header>
-<main>
-<h1>Check your UK capital gains tax, and see the working</h1>
-<p class="lede">Gainsheet is a set of Excel workbooks that apply HMRC's matching rules to your trades and give you the figures for your 2025/26 return. Every step is a formula you can check. Pay once, £39. No account, no uploads.</p>
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html"><img src="favicon_32.png" alt="">Gainsheet</a>
+<nav><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#guides">Guides</a><a class="nav-cta" href="https://gainsheet.gumroad.com/l/uk-shares-cgt-free">Try it free</a></nav>
+</div></header>
 
-<h2>Shares, ETFs and funds</h2>
-<p>For holdings outside an ISA or pension. Imports from Trading 212 and Interactive Brokers, or type in trades from any platform. Handles accumulation-fund income, excess reportable income on ETFs, and stock splits.</p>
-<div class="cta">
-<a class="btn" href="https://gainsheet.gumroad.com/l/uk-shares-cgt-free">Free Lite workbook</a>
-<a class="btn" href="https://gainsheet.gumroad.com/l/uk-shares-cgt">Shares &amp; funds, £39</a>
-</div>
-<ul>
-<li><a href="trading-212-capital-gains-tax.html">Trading 212 and capital gains tax</a></li>
-<li><a href="accumulation-fund-capital-gains-tax.html">Accumulation funds and CGT: add the reinvested income</a></li>
-<li><a href="section-104-pool-calculator-excel.html">Section 104 pool calculator in Excel</a></li>
-</ul>
+<main class="home">
 
-<h2>Crypto</h2>
-<p>Coinbase, Kraken and Binance imports, swaps, and a DeFi tab.</p>
-<div class="cta">
-<a class="btn" href="https://gainsheet.gumroad.com/l/crypto-tax-cheat-sheet">Free one-page cheat sheet</a>
-<a class="btn" href="https://gainsheet.gumroad.com/l/uk-crypto-tax-free">Free Lite workbook</a>
-<a class="btn" href="https://gainsheet.gumroad.com/l/uk-crypto-tax">Crypto, £39</a>
+<section class="hero"><div class="wrap">
+<div>
+<span class="eyebrow">For your 2025/26 Self Assessment</span>
+<h1>Capital gains tax on your shares, <em>worked out properly.</em></h1>
+<p class="sub">An Excel workbook that applies HMRC's same-day, 30-day and Section 104 rules to your trades, and gives you the exact figures for your return. Every step is a formula you can check.</p>
+<div class="btns">
+<a class="btn" href="https://gainsheet.gumroad.com/l/uk-shares-cgt-free">Try it free: 20 trades</a>
+<a class="btn ghost" href="https://gainsheet.gumroad.com/l/uk-shares-cgt">Full version, £39</a>
 </div>
-<ul>
-<li><a href="uk-crypto-tax-spreadsheet.html">A UK crypto tax spreadsheet for 2025/26: what it has to do</a></li>
-<li><a href="crypto-30-day-rule-example.html">The 30-day rule: a worked example</a></li>
+<ul class="trust">
+<li>Matches HMRC's worked examples</li>
+<li>No account, nothing uploaded</li>
+<li>Pay once</li>
 </ul>
+</div>
+<div class="shot"><div class="bar"><i></i><i></i><i></i><span>Gainsheet_UK_Shares_Funds_CGT_Calculator.xlsx</span></div>
+<img src="img/summary.webp" width="966" height="741" alt="The Summary sheet: total proceeds £125,175, net gain £13,269, estimated tax £2,465, and the SA108 boxes to copy into your return.">
+</div>
+</div></section>
+
+<div class="strip"><div class="wrap">
+<span>Online return deadline: <b>31 January 2027</b></span>
+<span>Annual exempt amount now just <b>£3,000</b></span>
+<span>Proceeds over <b>£50,000</b> must be reported, even with no gain</span>
+</div></div>
+
+<section class="band" id="how"><div class="wrap">
+<div class="head"><span class="eyebrow">How it works</span><h2>From broker export to SA108 in an evening</h2><p>No connecting accounts, no learning tax law. Paste, check, copy.</p></div>
+<div class="steps">
+<div class="step"><h3>Paste in your trades</h3><p>Import a Trading 212 or Interactive Brokers export, or type trades in from any platform: Hargreaves Lansdown, AJ Bell, Vanguard, Freetrade, anyone.</p></div>
+<div class="step"><h3>It applies HMRC's rules</h3><p>Same-day, then the 30-day "bed and breakfast" rule, then the Section 104 pool at average cost. Fees, splits and accumulation income are handled.</p></div>
+<div class="step"><h3>Copy the boxed figures</h3><p>Disposals, proceeds, costs, gains and losses for the listed shares section, plus an estimate of the tax and whether you have to report at all.</p></div>
+</div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<div class="head"><span class="eyebrow">Nothing hidden</span><h2>See exactly how every sale was matched</h2><p>Each disposal shows how much came from same-day buys, the 30-day rule and the pool, and links to the row that did the working. If HMRC ever asks, you have the computation.</p></div>
+<div class="shot wide-shot"><div class="bar"><i></i><i></i><i></i><span>Disposals</span></div>
+<img src="img/disposals.webp" width="1330" height="472" alt="The Disposals sheet listing 16 sales, each split into same-day, 30-day and pool cost, with the rule applied and a link to its working row." loading="lazy"></div>
+<p class="caption">Example data. Totals tie back to the Summary sheet automatically.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<div class="head"><span class="eyebrow">What it handles</span><h2>The parts DIY spreadsheets get wrong</h2></div>
+<div class="grid3">
+<div class="feat"><h3><span>30</span>The 30-day rule</h3><p>Sold and bought back within 30 days? Those shares match first, not the pool. Most home-made sheets miss this and get the gain wrong.</p></div>
+<div class="feat"><h3><span>Σ</span>A pool per holding</h3><p>Average cost across every purchase since you first bought, carried forward correctly through partial sales.</p></div>
+<div class="feat"><h3><span>+£</span>Accumulation income</h3><p>Reinvested fund income and ETF excess reportable income add to your cost. Leave them out and you pay tax twice.</p></div>
+<div class="feat"><h3><span>×</span>Stock splits</h3><p>A split changes the number of shares, not the cost. Enter it once and the pool adjusts.</p></div>
+<div class="feat"><h3><span>$</span>Fees and US shares</h3><p>Stamp duty and FX fees count as costs. Enter the pound value on the day and it all flows through.</p></div>
+<div class="feat"><h3><span>✓</span>Built-in checks</h3><p>Flags sales with no matching purchase, unknown types and missing values before you rely on the numbers.</p></div>
+</div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<div class="head"><span class="eyebrow">Compare</span><h2>Why not just use the broker's figure?</h2><p>Because it isn't the number HMRC asks for.</p></div>
+<div class="table-scroll"><table class="compare">
+<thead><tr><th></th><th class="us">Gainsheet</th><th>Broker's P&amp;L</th><th>Tax software</th><th>Accountant</th></tr></thead>
+<tbody>
+<tr><td>Applies HMRC's matching rules</td><td class="us yes">✓</td><td class="no">✗</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Shows the working for every sale</td><td class="us yes">✓</td><td class="no">✗</td><td class="part">Summary only</td><td class="part">On request</td></tr>
+<tr><td>Accumulation and reportable income</td><td class="us yes">✓</td><td class="no">✗</td><td class="part">Varies</td><td class="yes">✓</td></tr>
+<tr><td>Combines several platforms</td><td class="us yes">✓</td><td class="no">✗</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Your data stays on your computer</td><td class="us yes">✓</td><td class="no">n/a</td><td class="no">Uploaded</td><td class="no">Sent away</td></tr>
+<tr><td>Cost</td><td class="us">£39 once</td><td>Free</td><td>Yearly subscription</td><td>Usually hundreds</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band" id="pricing"><div class="wrap">
+<div class="head"><span class="eyebrow">Pricing</span><h2>Try it on your own trades first</h2><p>The free Lite version is the same workbook, limited to 20 transactions. If your numbers check out, upgrade.</p></div>
+<div class="prices">
+<div class="price"><h3>Lite</h3><p class="amt">Free</p>
+<ul><li>Shares, ETFs and funds</li><li>First 20 transactions</li><li>Full matching rules and checks</li><li>SA108 figures</li></ul>
+<a class="btn ghost" href="https://gainsheet.gumroad.com/l/uk-shares-cgt-free">Download free</a></div>
+<div class="price best"><h3>Shares &amp; funds</h3><p class="amt">£39 <small>one-off</small></p>
+<ul><li>Unlimited transactions</li><li>Trading 212 and IBKR imports</li><li>Accumulation income, ERI, splits</li><li>Every match shown as a formula</li><li>Use it for future years too</li></ul>
+<a class="btn" href="https://gainsheet.gumroad.com/l/uk-shares-cgt">Get the full version</a></div>
+<div class="price" id="crypto"><h3>Crypto</h3><p class="amt">£39 <small>one-off</small></p>
+<ul><li>Same HMRC rules, for coins</li><li>Coinbase, Kraken, Binance imports</li><li>Crypto-to-crypto swaps</li><li>DeFi tab</li></ul>
+<a class="btn ghost" href="https://gainsheet.gumroad.com/l/uk-crypto-tax">Get the crypto edition</a>
+<p style="margin:12px 0 0;font-size:.88rem;text-align:center"><a href="https://gainsheet.gumroad.com/l/uk-crypto-tax-free">Free crypto Lite</a> · <a href="https://gainsheet.gumroad.com/l/crypto-tax-cheat-sheet">Cheat sheet</a></p></div>
+</div>
+<p class="guarantee">Doesn't work for you? Email within 14 days for a full refund. <a href="terms.html">Terms</a></p>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<div class="head"><span class="eyebrow">Questions</span><h2>Before you buy</h2></div>
+<div class="faq">
+<details><summary>Do I need to report capital gains for 2025/26?</summary><p>Generally yes if your gains after losses are over the £3,000 annual exempt amount, if your total sale proceeds are over £50,000 even with no gain, or if you want to claim a loss. ISAs and pensions are exempt. The Summary sheet tells you which applies.</p></details>
+<details><summary>Why doesn't my broker's profit figure match?</summary><p>HMRC matches each sale with same-day purchases first, then purchases in the next 30 days, then the pool at average cost. Brokers track their own lots. If you've bought at several prices, or bought back within 30 days, the numbers differ.</p></details>
+<details><summary>I use several platforms. Does that work?</summary><p>Yes, and it has to: the same share held on two platforms is one pool for tax. Put all your trades in one workbook.</p></details>
+<details><summary>What do I need to run it?</summary><p>Microsoft Excel 2010 or later on Windows or Mac, or Excel on the web. It doesn't work in Google Sheets or Apple Numbers. There are no macros.</p></details>
+<details><summary>Is this tax advice?</summary><p>No. It's a calculation tool that applies HMRC's published rules (helpsheet HS284) to the data you enter. You're responsible for your return. If your affairs are complicated, talk to an accountant, who may well be glad of the workings.</p></details>
+<details><summary>What if it's wrong?</summary><p>Tell us. If there's an error in our calculations we'll fix it and send you the corrected version, at any time. If we can't, you get your money back.</p></details>
+</div>
+</div></section>
+
+<section class="band" id="guides"><div class="wrap">
+<div class="head"><span class="eyebrow">Free guides</span><h2>Understand the rules first</h2></div>
+<div class="cards">
+<a class="card" href="trading-212-capital-gains-tax.html"><span class="tag">Shares</span><h3>Trading 212 and capital gains tax</h3><p>From your CSV export to the SA108 figures, and where it usually goes wrong.</p></a>
+<a class="card" href="accumulation-fund-capital-gains-tax.html"><span class="tag">Funds</span><h3>Accumulation funds and CGT</h3><p>Why reinvested income adds to your cost, with a worked example.</p></a>
+<a class="card" href="section-104-pool-calculator-excel.html"><span class="tag">The rules</span><h3>The Section 104 pool, explained</h3><p>How average cost works, and how to calculate it in Excel.</p></a>
+<a class="card" href="crypto-30-day-rule-example.html"><span class="tag">The rules</span><h3>The 30-day rule: a worked example</h3><p>Bed and breakfasting, step by step.</p></a>
+<a class="card" href="uk-crypto-tax-spreadsheet.html"><span class="tag">Crypto</span><h3>A UK crypto tax spreadsheet for 2025/26</h3><p>What a spreadsheet has to do to get crypto CGT right.</p></a>
+</div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<div class="final">
+<h2>Get your numbers sorted before January</h2>
+<p>Download the free version, paste in your trades, and see your gain in minutes.</p>
+<div class="btns"><a class="btn" href="https://gainsheet.gumroad.com/l/uk-shares-cgt-free">Try it free</a><a class="btn ghost" href="https://gainsheet.gumroad.com/l/uk-shares-cgt">Full version, £39</a></div>
+</div>
+</div></section>
+
 </main>
-<footer>General information about HMRC's published rules, not tax advice. © 2026 Gainsheet.  <a href="terms.html">Terms of sale</a> · <a href="mailto:hello@gainsheet.co.uk">hello@gainsheet.co.uk</a></footer>
+<footer>General information about HMRC's published rules, not tax advice. © 2026 Gainsheet. <a href="terms.html">Terms of sale</a> · <a href="mailto:hello@gainsheet.co.uk">hello@gainsheet.co.uk</a></footer>
 </body>
 </html>
