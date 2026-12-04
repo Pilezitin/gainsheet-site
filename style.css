@@ -157,3 +157,4 @@ code{background:var(--soft);padding:2px 6px;border-radius:4px;font-size:.92em}
 footer{border-top:1px solid var(--line);background:var(--soft);color:var(--muted);font-size:.88rem;padding:28px 22px;text-align:center}
 footer a{color:var(--muted)}
 section[id],[id]{scroll-margin-top:72px}
+.byline{margin:18px 0 0;font-size:.92rem;color:var(--muted);border-left:3px solid var(--green);padding-left:12px}
